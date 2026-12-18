@@ -33,3 +33,14 @@ npm run build  # Outputs static bundle to ./dist
 2. Open **Settings → Pages** in your GitHub repository.
 3. Under **Build and deployment → Source**, select **GitHub Actions**.
 4. The workflow in `.github/workflows/deploy.yml` runs `npm run lint` and `npm run build`, then publishes `./dist` automatically (including `.nojekyll` and `404.html` static safeguards).
+
+
+## 🌐 Live Demo
+
+[Visit FoodBridge](https://bhuvaneshp63.github.io/FoodBridge/)
+
+FoodBridge is an educational prototype developed using
+AI tools as part of Task 3 of the Web Development
+Internship at InAmigos Foundation.
+
+Hosted on GitHub Pages.
