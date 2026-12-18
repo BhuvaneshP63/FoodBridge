@@ -1,0 +1,6 @@
+{
+  "name": "FoodBridge – Connecting Surplus Food with People in Need",
+  "description": "An interactive social-impact prototype connecting restaurants, households, NGOs, and volunteers to reduce food waste and support community food security. Web Development Internship Task 3 demonstration project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

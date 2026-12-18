@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodBridge – Connecting Surplus Food with People in Need</title>
+    <meta
+      name="description"
+      content="FoodBridge is an interactive social-impact prototype connecting restaurants, households, NGOs, and volunteers to reduce food waste and support communities facing food insecurity."
+    />
+    <meta property="og:title" content="FoodBridge – Connecting Surplus Food with People in Need" />
+    <meta
+      property="og:description"
+      content="An educational demonstration platform connecting surplus food donors with community hubs and volunteers."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B4332'/%3E%3Cpath d='M7 20c3-5 7-8 9-8s6 3 9 8' stroke='%23FAF8F3' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3Cpath d='M16 12V7m0 0c2.8 0 4.5 1.5 4.5 4-2.5 0-4.5-1.2-4.5-4z' stroke='%23F59E0B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        if (localStorage.getItem('foodbridge-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#FAF8F3] text-[#17231D] dark:bg-[#0B1410] dark:text-[#EDF3EE] antialiased selection:bg-[#1B4332] selection:text-white dark:selection:bg-[#D96B27] dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
